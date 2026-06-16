@@ -1,16 +1,40 @@
-## Hi there 👋
+# Hi, I'm Anubhav Pandey 👋
 
-<!--
-**anubhavv8784/anubhavv8784** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Java Developer | MERN Stack Learner | DSA Enthusiast
 
-Here are some ideas to get you started:
+## 🚀 About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🎓 B.Tech CSE Student
+- 💻 Aspiring Software Developer
+- 🌱 Learning MERN Stack
+- 🧩 Solved 288+ LeetCode Problems
+
+## 🛠 Tech Stack
+
+- Java
+- JavaScript
+- HTML
+- CSS
+- Node.js
+- Express.js
+- MongoDB
+- Git
+- GitHub
+- VS Code
+
+## 📈 Coding Profiles
+
+- LeetCode: https://leetcode.com/u/anubhav__8784/
+- GitHub: https://github.com/anubhavv8784
+
+## 🚀 Featured Projects
+
+### Real-Time Chat App
+Real-time messaging application using Socket.io.
+
+### Employee Payroll System
+Employee and payroll management system.
+
+### To-Do Application
+Task management CRUD application.
+
