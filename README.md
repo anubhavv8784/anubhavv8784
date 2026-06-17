@@ -1,15 +1,15 @@
-# Hi, I'm Anubhav Pandey 👋
+# Hi, I'm Anubhav Pandey
 
 ### Java Developer | MERN Stack Learner | DSA Enthusiast
 
-## 🚀 About Me
+## About Me
 
-- 🎓 B.Tech CSE Student
-- 💻 Aspiring Software Developer
-- 🌱 Learning MERN Stack
-- 🧩 Solved 288+ LeetCode Problems
+- B.Tech CSE Student
+- Aspiring Software Developer
+- Learning MERN Stack
+- Solved 288+ LeetCode Problems
 
-## 🛠 Tech Stack
+## Tech Stack
 
 - Java
 - JavaScript
@@ -22,12 +22,12 @@
 - GitHub
 - VS Code
 
-## 📈 Coding Profiles
+##  Coding Profiles
 
 - LeetCode: https://leetcode.com/u/anubhav__8784/
 - GitHub: https://github.com/anubhavv8784
 
-## 🚀 Featured Projects
+##  Featured Projects
 
 ### Real-Time Chat App
 Real-time messaging application using Socket.io.
