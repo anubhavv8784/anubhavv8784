@@ -30,11 +30,11 @@
 ##  Featured Projects
 
 ### Real-Time Chat App
-Real-time messaging application using Socket.io.
+Real-time messaging application.
 
-### Employee Payroll System
-Employee and payroll management system.
+### Smart Parking System
+A web-based parking management system with parking slot allocation, vehicle entry/exit tracking, and real-time parking availability.
 
-### To-Do Application
-Task management CRUD application.
+**Tech Stack:** Node.js, Express.js, MongoDB
+
 
